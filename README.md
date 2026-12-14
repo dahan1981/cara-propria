@@ -10,8 +10,8 @@ O método traduz escolhas de tipografia, cor, espaçamento e composição em tok
 
 Comece pelo [SKILL.md](SKILL.md) e consulte os [modelos](modelos/) e [casos](casos/) para ver exemplos de aplicação.
 
-[Guia original](https://github.com/matheusmongarde/cara-propria/blob/332e1c773e419c0fdc061bbab4f831a9865828af/README.md)
+[Guia original preservado nesta cópia](https://github.com/dahan1981/cara-propria/blob/332e1c773e419c0fdc061bbab4f831a9865828af/README.md)
 
 ## Origem e licença
 
-Projeto original de [matheusmongarde/cara-propria](https://github.com/matheusmongarde/cara-propria). Código sob a [licença MIT](LICENSE).
+Projeto original de `matheusmongarde/cara-propria`. Código sob a [licença MIT](LICENSE).
